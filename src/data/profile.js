@@ -102,28 +102,29 @@ export const EXPERIENCES = [
 // image: 16:10 WebP preview in /public/projects (captured from the live site).
 export const PROJECTS = [
   {
-    title: "Ana Nails · Gestão",
-    desc: "PWA mobile-first para uma nail designer gerenciar atendimentos, clientes, despesas e faturamento, com lembretes por Web Push agendados via pg_cron e Edge Functions.",
-    tags: ["React 19", "Supabase", "PWA", "Tailwind CSS"],
-    code: "https://github.com/flplemos/gestaoananails",
-    live: "https://gestaoananails.vercel.app",
-    image: "/projects/ananails.webp",
+    title: "NailsApp",
+    desc: "SaaS para manicures e nail designers: agenda que avisa conflito de horário, ficha das clientes, lucro do mês e lista de quem está na hora de voltar, com lembretes por Web Push. Nasceu para uma cliente e virou produto com assinatura.",
+    tags: ["React 19", "Supabase", "PWA", "SaaS"],
+    code: null, // repositório privado: o botão leva à landing, que tem a demo
+    live: "https://nailsapp.fl.dev.br",
+    liveLabel: "Ver landing e demo",
+    image: "/projects/nailsapp.webp",
     highlight: true,
   },
   {
-    title: "Espetaria do Gaguinho — Pedidos",
-    desc: "Sistema de pedidos (POS/KDS) em tempo real: garçom lança a comanda no celular e ela aparece na hora na tela da churrasqueira e no caixa, via Supabase Realtime.",
+    title: "Gestão de Pedidos para Espetarias",
+    desc: "Sistema de pedidos (POS/KDS) em tempo real, feito para uma espetaria e publicado em versão white label: garçom lança a comanda no celular e ela aparece na hora na tela da churrasqueira e no caixa, via Supabase Realtime.",
     tags: ["React 19", "Supabase Realtime", "Tailwind CSS"],
     code: "https://github.com/flplemos/espetaria-mvp",
     live: "https://espetaria-mvp.vercel.app",
     image: "/projects/espetaria-mvp.webp",
   },
   {
-    title: "Espetaria do Gaguinho — Cardápio",
-    desc: "Cardápio digital com carrinho, combos personalizáveis, frete por CEP (ViaCEP), horário de funcionamento e pedido finalizado direto no WhatsApp.",
-    tags: ["JavaScript", "ViaCEP", "WhatsApp"],
-    code: "https://github.com/flplemos/espetariadogaguinho",
-    live: "https://flplemos.github.io/espetariadogaguinho/",
+    title: "Cardápio Digital White Label",
+    desc: "Cardápio digital com carrinho, combos personalizáveis, frete por bairro via CEP (ViaCEP), horário de funcionamento e pedido finalizado no WhatsApp. A marca inteira (nome, logo, contato, horários e frete) sai de um único arquivo de configuração.",
+    tags: ["JavaScript", "ViaCEP", "WhatsApp", "White label"],
+    code: "https://github.com/flplemos/cardapio-digital",
+    live: "https://flplemos.github.io/cardapio-digital/",
     image: "/projects/cardapio.webp",
   },
   {

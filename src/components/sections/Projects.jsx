@@ -40,12 +40,14 @@ export default function Projects() {
                 ))}
               </ul>
               <div className="project-links">
-                <a href={p.code} target="_blank" rel="noreferrer" className="link-btn">
-                  <GithubIcon size={18} /> Código<span className="sr-only"> de {p.title} (abre em nova aba)</span>
-                </a>
+                {p.code && (
+                  <a href={p.code} target="_blank" rel="noreferrer" className="link-btn">
+                    <GithubIcon size={18} /> Código<span className="sr-only"> de {p.title} (abre em nova aba)</span>
+                  </a>
+                )}
                 {p.live && (
                   <a href={p.live} target="_blank" rel="noreferrer" className="link-btn link-btn-accent">
-                    Ver online <ArrowUpRight size={18} aria-hidden="true" />
+                    {p.liveLabel ?? "Ver online"} <ArrowUpRight size={18} aria-hidden="true" />
                     <span className="sr-only"> — {p.title} (abre em nova aba)</span>
                   </a>
                 )}
